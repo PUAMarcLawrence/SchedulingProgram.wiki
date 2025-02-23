@@ -6,16 +6,21 @@ User Manual
 This is the user manual on how to use the Scheduling Tools program
 # Account Creation/ Login
 1.	When you first access the Scheduling Tools website, it will lead the user to the login page
- [[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture1.png]]
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture1.png]]
+
 2.	If the user already has an account registered, he can use this credentials to login to the system, if not, Click on the Register New User to create an account. It will lead the user to the account creation window.
- 
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture2.png]] 
+
 3.	The use must input the required details on the text boxes (e.g. Username, Password.)
 4.	The user can select his role on the system if he is a Dean or a Subject Chair.
- 
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture3.png]] 
+
 5.	Next is selecting their program.
 6.	Lastly, The dean or subject chair can select their color for their identification in schedule making.
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture4.png]]
  
 7.	After registering, the user will be lead to the login page where he can use his newly created account to access the system
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture5.png]]
  
 # Scheduling Tools Navigation and Utilization
 This section shows the features offered by the Scheduling Tools Program
