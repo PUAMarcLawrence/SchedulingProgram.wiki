@@ -33,6 +33,7 @@ b.	The Settings button leads the user to the Settings page where the user can ch
  
 c.	The Subject Chair Management allows the user, specially the Dean to add programs and the names of the subjects chairs
 d.	The Upload Curriculum button allows the user to upload an excel (.xlsx) file in a fixed format to be displayed, reviewed, and edited
+
 [[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture8.png]]
  
 If the user chooses to upload an excel file, the file will be automatically read and displayed on the same page
