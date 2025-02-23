@@ -1,4 +1,4 @@
-<div align="justify>
+<div align="justify">
 Welcome to the SchedulingProgram wiki!
 
 Scheduling Tools 
