@@ -1,3 +1,4 @@
+<div align="justify>
 Welcome to the SchedulingProgram wiki!
 
 Scheduling Tools 
@@ -84,3 +85,4 @@ After creating a sandbox, the user can select the sandbox from the dropdown menu
 </div>
 The user can modify any cell in the display curriculum
 After modifying, the user can press the save button to apply the changes.
+</div>
