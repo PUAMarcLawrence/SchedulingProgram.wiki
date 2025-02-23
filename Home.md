@@ -88,4 +88,45 @@ After creating a sandbox, the user can select the sandbox from the dropdown menu
 </div>
 The user can modify any cell in the display curriculum
 After modifying, the user can press the save button to apply the changes.
+
+g.	The School Scheduling Button leads the user to a new page that allows him to create a schedule that is shared and can be seen by all users
+<div align="center">
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture18.png]] 
+[[ https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture19.png]]
+</div>
+
+The user can fill in all the blanks and choose all needed options to create a class he desires
+<div align="center">
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture20.png]]
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture21.png]]
+</div> 
+ 
+After filling all blanks and selecting needed options, the user can click on Add Class to create the class.
+The user then can click on the drop down menu on the side bar of the website and select show schedule to see the class he created.
+<div align="center">
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture22.png]]
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture23.png]]
+</div>  
+ 
+h.	On the sidebar, the user can also export the schedules selected from specific Curriculums, Batch, and Terms
+ 
+<div align="center">
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture24.png]]
+</div> 
+
+i.	On the sidebar, the user can select Delete classes to be able to remove classes
+
+<div align="center">
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture25.png]]
+</div> 
+ 
+They can select a class from a curriculum, batch, and Term to delete
+j.	Lastly, the user can select the edit a class from the sidebar to be able to modify classes
+
+<div align="center">
+[[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/main/images/usermanual_images/Picture26.png]]
+</div> 
+
+
+
 </div>
