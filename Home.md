@@ -6,7 +6,7 @@ User Manual
 This is the user manual on how to use the Scheduling Tools program
 # Account Creation/ Login
 1.	When you first access the Scheduling Tools website, it will lead the user to the login page
- 
+ [[https://github.com/PUAMarcLawrence/SchedulingProgram/blob/bf84451f34312bc04a2c3b5cf7687b1831edf6b5/images/usermanual_images/Picture1.png]]
 2.	If the user already has an account registered, he can use this credentials to login to the system, if not, Click on the Register New User to create an account. It will lead the user to the account creation window.
  
 3.	The use must input the required details on the text boxes (e.g. Username, Password.)
